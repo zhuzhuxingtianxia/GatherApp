@@ -5,8 +5,12 @@
 // clang-format off
 #pragma once
 #include "RNOH/Package.h"
+#include "CodePushPackage.h"
+#include "SafeAreaViewPackage.h"
 
 std::vector<rnoh::Package::Shared> createRNOHPackages(const rnoh::Package::Context &ctx) {
   return {
+    std::make_shared<rnoh::CodePushPackage>(ctx),
+    std::make_shared<rnoh::SafeAreaViewPackage>(ctx),
   };
 }

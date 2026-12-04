@@ -14,6 +14,8 @@ import { createRNPackages } from '../RNPackagesFactory';
 import { componentBuilder } from "@react-native-ohos/react-native-screens";
 import common from '@ohos.app.ability.common';
 import BuildProfile from 'BuildProfile';
+// CodePush
+// import { CodePushJSBundleProvider } from "@react-native-ohos/react-native-code-push/ts";
 
 let context = getContext(this) as common.UIAbilityContext;
 interface CodePushConfig{
@@ -49,6 +51,7 @@ struct Index {
     stopTracing();
   }
 
+  // CodePush配置
   setCodeConfig(){
       const CodePushConfig: CodePushConfig = {
         Staging:BuildProfile.Staging,
@@ -100,6 +103,7 @@ struct Index {
           jsBundleProvider: new TraceJSBundleProviderDecorator(
             new AnyJSBundleProvider([
               new MetroJSBundleProvider(),
+              // new CodePushJSBundleProvider(),
               // NOTE: to load the bundle from file, place it in
               // `/data/app/el2/100/base/com.rnoh.tester/files/bundle.harmony.js`
               // on your device. The path mismatch is due to app sandboxing on OpenHarmony

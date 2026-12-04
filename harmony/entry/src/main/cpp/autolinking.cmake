@@ -4,8 +4,12 @@ cmake_minimum_required(VERSION 3.5)
 
 # @actor RNOH_APP
 function(autolink_libraries target)
+    add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-code-push/src/main/cpp" ./rnoh_code_push)
+    add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-safe-area-context/src/main/cpp" ./rnoh_safe_area)
 
     set(AUTOLINKED_LIBRARIES
+        rnoh_code_push
+        rnoh_safe_area
     )
 
     foreach(lib ${AUTOLINKED_LIBRARIES})

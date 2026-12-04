@@ -1287,7 +1287,7 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
    */
 
   _reactNative.AppRegistry.registerComponent(_$$_REQUIRE(_dependencyMap[3], "./app.json").name, () => _App.default);
-},0,[1,2,640,641],"index.js");
+},0,[1,2,640,650],"index.js");
 __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
   function _interopRequireDefault(e) {
     return e && e.__esModule ? e : {
@@ -92889,19 +92889,14 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
    *
    * @format
    */
-  // import {
-  //   SafeAreaProvider,
-  //   useSafeAreaInsets,
-  //   initialWindowMetrics,
-  // } from "react-native-safe-area-context";
   function App() {
     var isDarkMode = (0, _reactNative.useColorScheme)() === 'dark';
     var PlatformName = "harmony";
-    return (
-      /*#__PURE__*/
-      // <SafeAreaProvider initialMetrics={initialWindowMetrics}>
-      //   <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      (0, _jsxRuntime.jsx)(_reactNative.View, {
+    return /*#__PURE__*/(0, _jsxRuntime.jsxs)(_$$_REQUIRE(_dependencyMap[2], "react-native-safe-area-context").SafeAreaProvider, {
+      initialMetrics: _$$_REQUIRE(_dependencyMap[2], "react-native-safe-area-context").initialWindowMetrics,
+      children: [/*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.StatusBar, {
+        barStyle: isDarkMode ? 'light-content' : 'dark-content'
+      }), /*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.View, {
         style: styles.container,
         children: /*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.Text, {
           style: {
@@ -92910,9 +92905,8 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
           },
           children: `Hello World ${PlatformName}`
         })
-      })
-      // </SafeAreaProvider>
-    );
+      })]
+    });
   }
   var styles = _reactNative.StyleSheet.create({
     container: {
@@ -92922,13 +92916,699 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
     }
   });
   var _default = exports.default = App;
-},640,[2,91],"src/app/App.tsx");
+},640,[2,91,641],"src/app/App.tsx");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  /**
+   * MIT License
+   *
+   * Copyright (C) 2025 Huawei Device Co., Ltd.
+   *
+   * Permission is hereby granted, free of charge, to any person obtaining a copy
+   * of this software and associated documentation files (the "Software"), to deal
+   * in the Software without restriction, including without limitation the rights
+   * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   * copies of the Software, and to permit persons to whom the Software is
+   * furnished to do so, subject to the following conditions:
+   *
+   * The above copyright notice and this permission notice shall be included in all
+   * copies or substantial portions of the Software.
+   *
+   * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   * SOFTWARE.
+   */
+  'use client';
+
+  /**
+   * Public API of `@react-native-ohos/react-native-safe-area-context`.
+   *
+   * Re-exports the upstream `react-native-safe-area-context` surface
+   * (`SafeAreaProvider`, hooks, `initialWindowMetrics`, shared types) and
+   * the HarmonyOS `SafeAreaView` implementation from this package.
+   *
+   * @example
+   * ```tsx
+   * import {
+   *   SafeAreaProvider,
+   *   SafeAreaView,
+   *   useSafeAreaInsets,
+   *   type EdgeInsets,
+   * } from 'react-native-safe-area-context';
+   *
+   * function Screen() {
+   *   const insets: EdgeInsets = useSafeAreaInsets();
+   *   return (
+   *     <SafeAreaProvider>
+   *       <SafeAreaView edges={['top', 'bottom']}>{insets.top}</SafeAreaView>
+   *     </SafeAreaProvider>
+   *   );
+   * }
+   * ```
+   */
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  Object.keys(_$$_REQUIRE(_dependencyMap[0], "react-native-safe-area-context/src/SafeAreaContext")).forEach(function (key) {
+    if (key === "default" || key === "__esModule") return;
+    if (key in exports && exports[key] === _$$_REQUIRE(_dependencyMap[0], "react-native-safe-area-context/src/SafeAreaContext")[key]) return;
+    Object.defineProperty(exports, key, {
+      enumerable: true,
+      get: function () {
+        return _$$_REQUIRE(_dependencyMap[0], "react-native-safe-area-context/src/SafeAreaContext")[key];
+      }
+    });
+  });
+  Object.keys(_$$_REQUIRE(_dependencyMap[1], "./SafeAreaView")).forEach(function (key) {
+    if (key === "default" || key === "__esModule") return;
+    if (key in exports && exports[key] === _$$_REQUIRE(_dependencyMap[1], "./SafeAreaView")[key]) return;
+    Object.defineProperty(exports, key, {
+      enumerable: true,
+      get: function () {
+        return _$$_REQUIRE(_dependencyMap[1], "./SafeAreaView")[key];
+      }
+    });
+  });
+  Object.keys(_$$_REQUIRE(_dependencyMap[2], "react-native-safe-area-context/src//InitialWindow")).forEach(function (key) {
+    if (key === "default" || key === "__esModule") return;
+    if (key in exports && exports[key] === _$$_REQUIRE(_dependencyMap[2], "react-native-safe-area-context/src//InitialWindow")[key]) return;
+    Object.defineProperty(exports, key, {
+      enumerable: true,
+      get: function () {
+        return _$$_REQUIRE(_dependencyMap[2], "react-native-safe-area-context/src//InitialWindow")[key];
+      }
+    });
+  });
+  Object.keys(_$$_REQUIRE(_dependencyMap[3], "react-native-safe-area-context/src//SafeArea.types")).forEach(function (key) {
+    if (key === "default" || key === "__esModule") return;
+    if (key in exports && exports[key] === _$$_REQUIRE(_dependencyMap[3], "react-native-safe-area-context/src//SafeArea.types")[key]) return;
+    Object.defineProperty(exports, key, {
+      enumerable: true,
+      get: function () {
+        return _$$_REQUIRE(_dependencyMap[3], "react-native-safe-area-context/src//SafeArea.types")[key];
+      }
+    });
+  });
+},641,[642,645,647,649],"node_modules/.pnpm/@react-native-ohos+react-native-safe-area-context@5.6.5_react-native@0.86.3_@babel+core_33c78a1ad84f369e863b9e9dfe189d45/node_modules/@react-native-ohos/react-native-safe-area-context/src/index.tsx");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  exports.SafeAreaInsetsContext = exports.SafeAreaFrameContext = exports.SafeAreaContext = exports.SafeAreaConsumer = void 0;
+  exports.SafeAreaListener = SafeAreaListener;
+  exports.SafeAreaProvider = SafeAreaProvider;
+  exports.useSafeArea = useSafeArea;
+  exports.useSafeAreaFrame = useSafeAreaFrame;
+  exports.useSafeAreaInsets = useSafeAreaInsets;
+  exports.withSafeAreaInsets = withSafeAreaInsets;
+  var _slicedToArray2 = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[1], "@babel/runtime/helpers/slicedToArray"));
+  var React = _interopRequireWildcard(_$$_REQUIRE(_dependencyMap[2], "react"));
+  var _reactNative = _$$_REQUIRE(_dependencyMap[3], "react-native");
+  var _jsxRuntime = _$$_REQUIRE(_dependencyMap[4], "react/jsx-runtime");
+  var _jsxFileName = "/Users/hil/Desktop/MyGit/GatherApp/node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/SafeAreaContext.tsx";
+  var cache;
+  function _interopRequireWildcard(e, t) { if (!t && e && e.__esModule) return e; var r, c, a = Object.defineProperty, n = { __proto__: null, default: e }; if (Object(e) !== e) return n; if (cache || "function" != typeof WeakMap || (cache = new WeakMap()), cache) { if (cache.has(e)) return cache.get(e); cache.set(e, n); } for (c in e) "default" !== c && {}.hasOwnProperty.call(e, c) && ((r = a && Object.getOwnPropertyDescriptor(e, c)) && (r.get || r.set) ? a(n, c, r) : n[c] = e[c]); return n; }
+  var isDev = process.env.NODE_ENV !== 'production';
+  var SafeAreaInsetsContext = exports.SafeAreaInsetsContext = React.createContext(null);
+  if (isDev) {
+    SafeAreaInsetsContext.displayName = 'SafeAreaInsetsContext';
+  }
+  var SafeAreaFrameContext = exports.SafeAreaFrameContext = React.createContext(null);
+  if (isDev) {
+    SafeAreaFrameContext.displayName = 'SafeAreaFrameContext';
+  }
+  function SafeAreaProvider({
+    children,
+    initialMetrics,
+    initialSafeAreaInsets,
+    style,
+    ...others
+  }) {
+    var parentInsets = useParentSafeAreaInsets();
+    var parentFrame = useParentSafeAreaFrame();
+    var _React$useState = React.useState(initialMetrics?.insets ?? initialSafeAreaInsets ?? parentInsets ?? null),
+      _React$useState2 = (0, _slicedToArray2.default)(_React$useState, 2),
+      insets = _React$useState2[0],
+      setInsets = _React$useState2[1];
+    var _React$useState3 = React.useState(initialMetrics?.frame ?? parentFrame ?? {
+        // Backwards compat so we render anyway if we don't have frame.
+        x: 0,
+        y: 0,
+        width: _reactNative.Dimensions.get('window').width,
+        height: _reactNative.Dimensions.get('window').height
+      }),
+      _React$useState4 = (0, _slicedToArray2.default)(_React$useState3, 2),
+      frame = _React$useState4[0],
+      setFrame = _React$useState4[1];
+    var onInsetsChange = React.useCallback(event => {
+      var _event$nativeEvent = event.nativeEvent,
+        nextFrame = _event$nativeEvent.frame,
+        nextInsets = _event$nativeEvent.insets;
+      setFrame(curFrame => {
+        if (
+        // Backwards compat with old native code that won't send frame.
+        nextFrame && (nextFrame.height !== curFrame.height || nextFrame.width !== curFrame.width || nextFrame.x !== curFrame.x || nextFrame.y !== curFrame.y)) {
+          return nextFrame;
+        } else {
+          return curFrame;
+        }
+      });
+      setInsets(curInsets => {
+        if (!curInsets || nextInsets.bottom !== curInsets.bottom || nextInsets.left !== curInsets.left || nextInsets.right !== curInsets.right || nextInsets.top !== curInsets.top) {
+          return nextInsets;
+        } else {
+          return curInsets;
+        }
+      });
+    }, []);
+    return /*#__PURE__*/(0, _jsxRuntime.jsx)(_$$_REQUIRE(_dependencyMap[5], "./NativeSafeAreaProvider").NativeSafeAreaProvider, {
+      style: [styles.fill, style],
+      onInsetsChange: onInsetsChange,
+      ...others,
+      children: insets != null ? /*#__PURE__*/(0, _jsxRuntime.jsx)(SafeAreaFrameContext.Provider, {
+        value: frame,
+        children: /*#__PURE__*/(0, _jsxRuntime.jsx)(SafeAreaInsetsContext.Provider, {
+          value: insets,
+          children: children
+        })
+      }) : null
+    });
+  }
+  function SafeAreaListener({
+    onChange,
+    style,
+    children,
+    ...others
+  }) {
+    return /*#__PURE__*/(0, _jsxRuntime.jsx)(_$$_REQUIRE(_dependencyMap[5], "./NativeSafeAreaProvider").NativeSafeAreaProvider, {
+      ...others,
+      style: [styles.fill, style],
+      onInsetsChange: e => {
+        onChange({
+          insets: e.nativeEvent.insets,
+          frame: e.nativeEvent.frame
+        });
+      },
+      children: children
+    });
+  }
+  var styles = _reactNative.StyleSheet.create({
+    fill: {
+      flex: 1
+    }
+  });
+  function useParentSafeAreaInsets() {
+    return React.useContext(SafeAreaInsetsContext);
+  }
+  function useParentSafeAreaFrame() {
+    return React.useContext(SafeAreaFrameContext);
+  }
+  var NO_INSETS_ERROR = 'No safe area value available. Make sure you are rendering `<SafeAreaProvider>` at the top of your app.';
+  function useSafeAreaInsets() {
+    var insets = React.useContext(SafeAreaInsetsContext);
+    if (insets == null) {
+      throw new Error(NO_INSETS_ERROR);
+    }
+    return insets;
+  }
+  function useSafeAreaFrame() {
+    var frame = React.useContext(SafeAreaFrameContext);
+    if (frame == null) {
+      throw new Error(NO_INSETS_ERROR);
+    }
+    return frame;
+  }
+  function withSafeAreaInsets(WrappedComponent) {
+    return React.forwardRef((props, ref) => {
+      var insets = useSafeAreaInsets();
+      return /*#__PURE__*/(0, _jsxRuntime.jsx)(WrappedComponent, {
+        ...props,
+        insets: insets,
+        ref: ref
+      });
+    });
+  }
+
+  /**
+   * @deprecated
+   */
+  function useSafeArea() {
+    return useSafeAreaInsets();
+  }
+
+  /**
+   * @deprecated
+   */
+  var SafeAreaConsumer = exports.SafeAreaConsumer = SafeAreaInsetsContext.Consumer;
+
+  /**
+   * @deprecated
+   */
+  var SafeAreaContext = exports.SafeAreaContext = SafeAreaInsetsContext;
+},642,[1,29,58,2,91,643],"node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/SafeAreaContext.tsx");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  Object.defineProperty(exports, "NativeSafeAreaProvider", {
+    enumerable: true,
+    get: function () {
+      return _NativeSafeAreaProvider.default;
+    }
+  });
+  var _NativeSafeAreaProvider = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[1], "./specs/NativeSafeAreaProvider"));
+},643,[1,644],"node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/NativeSafeAreaProvider.tsx");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  exports.default = exports.__INTERNAL_VIEW_CONFIG = void 0;
+  var _codegenNativeComponent = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[1], "react-native/Libraries/Utilities/codegenNativeComponent"));
+  var nativeComponentName = 'RNCSafeAreaProvider';
+  var __INTERNAL_VIEW_CONFIG = exports.__INTERNAL_VIEW_CONFIG = {
+    uiViewClassName: "RNCSafeAreaProvider",
+    directEventTypes: {
+      topInsetsChange: {
+        registrationName: "onInsetsChange"
+      }
+    },
+    validAttributes: {
+      ..._$$_REQUIRE(_dependencyMap[2], "react-native/Libraries/NativeComponent/ViewConfigIgnore").ConditionallyIgnoredEventHandlers({
+        onInsetsChange: true
+      })
+    }
+  };
+  var _default = exports.default = _$$_REQUIRE(_dependencyMap[3], "react-native/Libraries/NativeComponent/NativeComponentRegistry").get(nativeComponentName, () => __INTERNAL_VIEW_CONFIG);
+},644,[1,345,160,107],"node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/specs/NativeSafeAreaProvider.ts");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  exports.SafeAreaView = void 0;
+  var _slicedToArray2 = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[1], "@babel/runtime/helpers/slicedToArray"));
+  var _react = _interopRequireWildcard(_$$_REQUIRE(_dependencyMap[2], "react"));
+  var React = _react;
+  var _NativeSafeAreaView = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[3], "./specs/NativeSafeAreaView"));
+  var _jsxRuntime = _$$_REQUIRE(_dependencyMap[4], "react/jsx-runtime");
+  var _jsxFileName = "/Users/hil/Desktop/MyGit/GatherApp/node_modules/.pnpm/@react-native-ohos+react-native-safe-area-context@5.6.5_react-native@0.86.3_@babel+core_33c78a1ad84f369e863b9e9dfe189d45/node_modules/@react-native-ohos/react-native-safe-area-context/src/SafeAreaView.tsx";
+  /**
+   * MIT License
+   *
+   * Copyright (C) 2025 Huawei Device Co., Ltd.
+   *
+   * Permission is hereby granted, free of charge, to any person obtaining a copy
+   * of this software and associated documentation files (the "Software"), to deal
+   * in the Software without restriction, including without limitation the rights
+   * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   * copies of the Software, and to permit persons to whom the Software is
+   * furnished to do so, subject to the following conditions:
+   *
+   * The above copyright notice and this permission notice shall be included in all
+   * copies or substantial portions of the Software.
+   *
+   * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   * SOFTWARE.
+   */
+  /**
+   * Default {@link EdgeMode} for every edge when {@link SafeAreaView}
+   * is used without an `edges` prop: apply insets additively on all sides.
+   */
+  var cache;
+  function _interopRequireWildcard(e, t) { if (!t && e && e.__esModule) return e; var r, c, a = Object.defineProperty, n = { __proto__: null, default: e }; if (Object(e) !== e) return n; if (cache || "function" != typeof WeakMap || (cache = new WeakMap()), cache) { if (cache.has(e)) return cache.get(e); cache.set(e, n); } for (c in e) "default" !== c && {}.hasOwnProperty.call(e, c) && ((r = a && Object.getOwnPropertyDescriptor(e, c)) && (r.get || r.set) ? a(n, c, r) : n[c] = e[c]); return n; }
+  var defaultEdges = {
+    top: 'additive',
+    left: 'additive',
+    bottom: 'additive',
+    right: 'additive'
+  };
+
+  /**
+   * Props accepted by {@link SafeAreaView}. Same surface as
+   * {@link NativeSafeAreaViewProps}: standard `View` props plus `mode`
+   * and `edges`.
+   *
+   * @example
+   * ```tsx
+   * const props: SafeAreaViewProps = {
+   *   mode: 'padding',
+   *   edges: {top: 'additive', bottom: 'maximum'},
+   * };
+   * ```
+   */
+
+  /**
+   * Resolves the spacing written to one edge from its {@link EdgeMode},
+   * the system inset, and the value already present on the caller's style.
+   *
+   * @param edgeMode - `'off'`, `'maximum'`, or any other value treated as
+   *   `'additive'`.
+   * @param insetValue - System safe-area inset for this edge, in density-
+   *   independent pixels.
+   * @param edgeValue - Padding or margin already set by the caller for
+   *   this edge.
+   * @returns The spacing to apply: `edgeValue` when off, the larger of
+   *   the two values when maximum, otherwise `insetValue + edgeValue`.
+   *
+   * @example
+   * ```ts
+   * getEdgeValue('additive', 44, 8); // 52
+   * getEdgeValue('maximum', 44, 60); // 60
+   * getEdgeValue('off', 44, 8); // 8
+   * ```
+   */
+  function getEdgeValue(edgeMode, insetValue, edgeValue) {
+    if (edgeMode === 'off') {
+      return edgeValue;
+    } else if (edgeMode === 'maximum') {
+      return Math.max(insetValue, edgeValue);
+    } else {
+      return insetValue + edgeValue;
+    }
+  }
+
+  /**
+   * A `View` that applies window safe-area insets as padding or margin so
+   * children stay clear of the status bar, notch, and navigation indicator.
+   *
+   * Wrap the tree in `SafeAreaProvider` (re-exported from this package)
+   * so insets are available. On HarmonyOS the native view reports insets
+   * through `onSafeAreaValueChange`; this component then merges them with
+   * the caller's style using each edge's {@link EdgeMode}.
+   *
+   * @param props - {@link SafeAreaViewProps} plus a forwarded `ref`.
+   * @param props.mode - Apply insets as `'padding'` (default) or `'margin'`.
+   * @param props.edges - Edges to inset. An array treats listed edges as
+   *   `'additive'`; an {@link EdgeRecord} sets a mode per edge. Omitted
+   *   edges are `'off'`. When omitted entirely, all four edges are
+   *   `'additive'`.
+   * @param ref - Optional ref to the native {@link NativeSafeAreaViewInstance}.
+   * @returns A host view whose padding or margin includes the resolved
+   *   safe-area spacing.
+   *
+   * @example
+   * ```tsx
+   * import {
+   *   SafeAreaProvider,
+   *   SafeAreaView,
+   * } from 'react-native-safe-area-context';
+   *
+   * function Screen() {
+   *   return (
+   *     <SafeAreaProvider>
+   *       <SafeAreaView edges={['top', 'bottom']} mode="padding">
+   *         {children}
+   *       </SafeAreaView>
+   *     </SafeAreaProvider>
+   *   );
+   * }
+   * ```
+   *
+   * @example
+   * ```tsx
+   * <SafeAreaView
+   *   mode="margin"
+   *   edges={{top: 'additive', bottom: 'maximum', left: 'off', right: 'off'}}
+   * />
+   * ```
+   */
+  var SafeAreaView = exports.SafeAreaView = React.forwardRef(({
+    edges,
+    ...props
+  }, ref) => {
+    var nativeEdges = (0, _react.useMemo)(() => {
+      if (edges == null) {
+        return defaultEdges;
+      }
+      var edgesObj = Array.isArray(edges) ? edges.reduce((acc, edge) => {
+        acc[edge] = 'additive';
+        return acc;
+      }, {}) :
+      // ts has trouble with refining readonly arrays.
+      edges;
+
+      // make sure that we always pass all edges, required for fabric
+      var requiredEdges = {
+        top: edgesObj.top ?? 'off',
+        right: edgesObj.right ?? 'off',
+        bottom: edgesObj.bottom ?? 'off',
+        left: edgesObj.left ?? 'off'
+      };
+      return requiredEdges;
+    }, [edges]);
+    var _useState = (0, _react.useState)(false),
+      _useState2 = (0, _slicedToArray2.default)(_useState, 2),
+      isFirstRefresh = _useState2[0],
+      setIsFirstRefresh = _useState2[1];
+    var isOnChangeRef = (0, _react.useRef)(false);
+    var safeAreaTopRef = (0, _react.useRef)(0);
+    var safeAreaLeftRef = (0, _react.useRef)(0);
+    var safeAreaBottomRef = (0, _react.useRef)(0);
+    var safeAreaRightRef = (0, _react.useRef)(0);
+    var safeAreaStyle = [props.style];
+    var rawPadding = 0;
+    var rawMargin = 0;
+    var rawPaddingTop = undefined;
+    var rawPaddingLeft = undefined;
+    var rawPaddingBottom = undefined;
+    var rawPaddingRight = undefined;
+    var rawMarginTop = undefined;
+    var rawMarginLeft = undefined;
+    var rawMarginBottom = undefined;
+    var rawMarginRight = undefined;
+    var safeAreaChange = e => {
+      var insets = e.nativeEvent.safeAreaViewInsetsValue;
+      if (insets?.top !== undefined) {
+        safeAreaTopRef.current = insets.top;
+      }
+      if (insets?.right !== undefined) {
+        safeAreaRightRef.current = insets.right;
+      }
+      if (insets?.bottom !== undefined) {
+        safeAreaBottomRef.current = insets.bottom;
+      }
+      if (insets?.left !== undefined) {
+        safeAreaLeftRef.current = insets.left;
+      }
+      if (!isOnChangeRef.current) {
+        setIsFirstRefresh(true);
+      }
+      isOnChangeRef.current = true;
+    };
+    var rawProp = props.style;
+    var i;
+    if (rawProp && rawProp.length > 0) {
+      for (i = 0; i < rawProp.length; i++) {
+        if (rawProp[i]?.padding) {
+          rawPadding = rawProp[i]?.padding;
+        }
+        if (rawProp[i]?.margin) {
+          rawMargin = rawProp[i]?.margin;
+        }
+        if (rawProp[i]?.paddingTop) {
+          rawPaddingTop = rawProp[i]?.paddingTop;
+        }
+        if (rawProp[i]?.paddingLeft) {
+          rawPaddingLeft = rawProp[i]?.paddingLeft;
+        }
+        if (rawProp[i]?.paddingRight) {
+          rawPaddingRight = rawProp[i]?.paddingRight;
+        }
+        if (rawProp[i]?.paddingBottom) {
+          rawPaddingBottom = rawProp[i]?.paddingBottom;
+        }
+        if (rawProp[i]?.marginTop) {
+          rawMarginTop = rawProp[i]?.marginTop;
+        }
+        if (rawProp[i]?.marginLeft) {
+          rawMarginLeft = rawProp[i]?.marginLeft;
+        }
+        if (rawProp[i]?.marginRight) {
+          rawMarginRight = rawProp[i]?.marginRight;
+        }
+        if (rawProp[i]?.marginBottom) {
+          rawMarginBottom = rawProp[i]?.marginBottom;
+        }
+      }
+    }
+    if (!rawPaddingTop) {
+      rawPaddingTop = rawPadding;
+    }
+    if (!rawPaddingLeft) {
+      rawPaddingLeft = rawPadding;
+    }
+    if (!rawPaddingRight) {
+      rawPaddingRight = rawPadding;
+    }
+    if (!rawPaddingBottom) {
+      rawPaddingBottom = rawPadding;
+    }
+    if (!rawMarginTop) {
+      rawMarginTop = rawMargin;
+    }
+    if (!rawMarginLeft) {
+      rawMarginLeft = rawMargin;
+    }
+    if (!rawMarginRight) {
+      rawMarginRight = rawMargin;
+    }
+    if (!rawMarginBottom) {
+      rawMarginBottom = rawMargin;
+    }
+    if (isOnChangeRef.current) {
+      if (props.mode === 'margin') {
+        var realTop = getEdgeValue(nativeEdges.top, safeAreaTopRef.current, rawMarginTop);
+        var realLeft = getEdgeValue(nativeEdges.left, safeAreaLeftRef.current, rawMarginLeft);
+        var realBottom = getEdgeValue(nativeEdges.bottom, safeAreaBottomRef.current, rawMarginBottom);
+        var realRight = getEdgeValue(nativeEdges.right, safeAreaRightRef.current, rawMarginRight);
+        safeAreaStyle = [props.style, {
+          marginTop: realTop,
+          marginLeft: realLeft,
+          marginBottom: realBottom,
+          marginRight: realRight
+        }];
+      } else {
+        var _realTop = getEdgeValue(nativeEdges.top, safeAreaTopRef.current, rawPaddingTop);
+        var _realLeft = getEdgeValue(nativeEdges.left, safeAreaLeftRef.current, rawPaddingLeft);
+        var _realBottom = getEdgeValue(nativeEdges.bottom, safeAreaBottomRef.current, rawPaddingBottom);
+        var _realRight = getEdgeValue(nativeEdges.right, safeAreaRightRef.current, rawPaddingRight);
+        safeAreaStyle = [props.style, {
+          paddingTop: _realTop,
+          paddingLeft: _realLeft,
+          paddingBottom: _realBottom,
+          paddingRight: _realRight
+        }];
+      }
+    }
+    return /*#__PURE__*/(0, _jsxRuntime.jsx)(_NativeSafeAreaView.default, {
+      ...props,
+      style: safeAreaStyle,
+      edges: nativeEdges,
+      isFirstRefresh: isFirstRefresh,
+      onSafeAreaValueChange: safeAreaChange,
+      ref: ref
+    });
+  });
+},645,[1,29,58,646,91],"node_modules/.pnpm/@react-native-ohos+react-native-safe-area-context@5.6.5_react-native@0.86.3_@babel+core_33c78a1ad84f369e863b9e9dfe189d45/node_modules/@react-native-ohos/react-native-safe-area-context/src/SafeAreaView.tsx");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  exports.default = exports.__INTERNAL_VIEW_CONFIG = void 0;
+  var _codegenNativeComponent = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[1], "react-native/Libraries/Utilities/codegenNativeComponent")); /**
+                                                                                                                                                    * MIT License
+                                                                                                                                                    *
+                                                                                                                                                    * Copyright (C) 2025 Huawei Device Co., Ltd.
+                                                                                                                                                    *
+                                                                                                                                                    * Permission is hereby granted, free of charge, to any person obtaining a copy
+                                                                                                                                                    * of this software and associated documentation files (the "Software"), to deal
+                                                                                                                                                    * in the Software without restriction, including without limitation the rights
+                                                                                                                                                    * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+                                                                                                                                                    * copies of the Software, and to permit persons to whom the Software is
+                                                                                                                                                    * furnished to do so, subject to the following conditions:
+                                                                                                                                                    *
+                                                                                                                                                    * The above copyright notice and this permission notice shall be included in all
+                                                                                                                                                    * copies or substantial portions of the Software.
+                                                                                                                                                    *
+                                                                                                                                                    * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+                                                                                                                                                    * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+                                                                                                                                                    * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+                                                                                                                                                    * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+                                                                                                                                                    * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+                                                                                                                                                    * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+                                                                                                                                                    * SOFTWARE.
+                                                                                                                                                    */
+
+  /**
+   * Native event payload emitted when HarmonyOS reports updated
+   * `SafeAreaView` insets.
+   *
+   * @example
+   * ```ts
+   * const onChange = (event: {nativeEvent: onSafeAreaValueChangeEvent}) => {
+   *   const top = event.nativeEvent.safeAreaViewInsetsValue?.top ?? 0;
+   * };
+   * ```
+   */
+
+  /**
+   * Codegen props for the `RNCSafeAreaView` host component.
+   *
+   * @example
+   * ```ts
+   * const props: NativeProps = {
+   *   mode: 'padding',
+   *   edges: {top: 'additive', right: 'off', bottom: 'additive', left: 'off'},
+   *   isFirstRefresh: false,
+   *   onSafeAreaValueChange: () => {},
+   * };
+   * ```
+   */
+
+  var nativeComponentName = 'RNCSafeAreaView';
+  var __INTERNAL_VIEW_CONFIG = exports.__INTERNAL_VIEW_CONFIG = {
+    uiViewClassName: "RNCSafeAreaView",
+    directEventTypes: {
+      topSafeAreaValueChange: {
+        registrationName: "onSafeAreaValueChange"
+      }
+    },
+    validAttributes: {
+      mode: true,
+      edges: true,
+      isFirstRefresh: true,
+      ..._$$_REQUIRE(_dependencyMap[2], "react-native/Libraries/NativeComponent/ViewConfigIgnore").ConditionallyIgnoredEventHandlers({
+        onSafeAreaValueChange: true
+      })
+    }
+  };
+  var _default = exports.default = _$$_REQUIRE(_dependencyMap[3], "react-native/Libraries/NativeComponent/NativeComponentRegistry").get(nativeComponentName, () => __INTERNAL_VIEW_CONFIG);
+},646,[1,345,160,107],"node_modules/.pnpm/@react-native-ohos+react-native-safe-area-context@5.6.5_react-native@0.86.3_@babel+core_33c78a1ad84f369e863b9e9dfe189d45/node_modules/@react-native-ohos/react-native-safe-area-context/src/specs/NativeSafeAreaView.ts");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  exports.initialWindowSafeAreaInsets = exports.initialWindowMetrics = void 0;
+  var _NativeSafeAreaContext = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[1], "./specs/NativeSafeAreaContext"));
+  var initialWindowMetrics = exports.initialWindowMetrics = _NativeSafeAreaContext.default?.getConstants?.()?.initialWindowMetrics ?? null;
+
+  /**
+   * @deprecated
+   */
+  var initialWindowSafeAreaInsets = exports.initialWindowSafeAreaInsets = initialWindowMetrics?.insets;
+},647,[1,648],"node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/InitialWindow.native.ts");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+  exports.default = void 0;
+  var _reactNative = _$$_REQUIRE(_dependencyMap[0], "react-native");
+  var _default = exports.default = _reactNative.TurboModuleRegistry.get('RNCSafeAreaContext');
+},648,[2],"node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/specs/NativeSafeAreaContext.ts");
+__d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
+  Object.defineProperty(exports, "__esModule", {
+    value: true
+  });
+},649,[],"node_modules/.pnpm/react-native-safe-area-context@5.8.0_react-native@0.86.3_@babel+core@7.29.16_@react-nat_6bf9d05cbca59dadb40242a0b5d9471e/node_modules/react-native-safe-area-context/src/SafeArea.types.ts");
 __d(function(global, require, _importDefaultUnused, _importAllUnused, module, exports, _dependencyMapUnused) {
   module.exports = {
   "name": "GatherApp",
   "displayName": "GatherApp"
 }
 ;
-},641,[],"app.json");
+},650,[],"app.json");
 __r(3);
 __r(0);

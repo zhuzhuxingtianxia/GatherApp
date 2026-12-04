@@ -1,14 +1,17 @@
+
+cmake_minimum_required(VERSION 3.5)
 project(rnapp)
-cmake_minimum_required(VERSION 3.4.1)
+
 set(CMAKE_SKIP_BUILD_RPATH TRUE)
 set(OH_MODULE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../oh_modules")
 set(OH_MODULES "${CMAKE_CURRENT_SOURCE_DIR}/../../../oh_modules")
-set(OH_MODULES_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../../../oh_modules")
+set(OH_MODULES_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../../oh_modules")
 set(RNOH_APP_DIR "${CMAKE_CURRENT_SOURCE_DIR}")
 
-message(STATUS "========================================")
-message(STATUS "变量值为: ${OH_MODULES_DIR}")
-message(STATUS "========================================")
+message(NOTICE "[CMake]========================================")
+message(NOTICE "[CMake]CMAKE_CURRENT_SOURCE_DIR为: ${CMAKE_CURRENT_SOURCE_DIR}")
+message(NOTICE "[CMake]OH_MODULES_DIR: ${OH_MODULES_DIR}")
+message(NOTICE "[CMake]========================================")
 
 include("${CMAKE_CURRENT_SOURCE_DIR}/autolinking.cmake")
 
@@ -34,4 +37,4 @@ autolink_libraries(rnoh_app)
 target_link_libraries(rnoh_app PUBLIC rnoh)
 target_link_libraries(rnoh_app PUBLIC rnoh_screens)
 
-
+message(NOTICE "[CMake]========================================")

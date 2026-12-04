@@ -28,6 +28,9 @@ source 'https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git'
 ```
 
 ## ohos_react_native适配
+
+要求SDK:26.0.0
+
 [ReactNative鸿蒙可在这里查看文档](https://gitcode.com/CPF-RN/ohos_react_native)
 
 [环境搭建](https://gitcode.com/CPF-RN/ohos_react_native/blob/main/docs/zh-cn/02-%E5%BC%80%E5%8F%91/01-%E7%8E%AF%E5%A2%83%E4%B8%8E%E5%B7%A5%E5%85%B7/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA.md)

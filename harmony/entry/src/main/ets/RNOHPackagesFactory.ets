@@ -3,8 +3,12 @@
  * DO NOT modify it manually, your changes WILL be overwritten.
  */
 import type { RNPackageContext, RNOHPackage } from '@rnoh/react-native-openharmony';
+import CodePushPackage from '@react-native-ohos/react-native-code-push';
+import SafeAreaViewPackage from '@react-native-ohos/react-native-safe-area-context';
 
 export function createRNOHPackages(ctx: RNPackageContext): RNOHPackage[] {
   return [
+    new CodePushPackage(ctx),
+    new SafeAreaViewPackage(ctx),
   ];
 }
