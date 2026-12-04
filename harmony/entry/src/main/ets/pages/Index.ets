@@ -11,9 +11,24 @@ import {
   RNOHCoreContext
 } from '@rnoh/react-native-openharmony';
 import { createRNPackages } from '../RNPackagesFactory';
+import { componentBuilder } from "@react-native-ohos/react-native-screens";
+import common from '@ohos.app.ability.common';
+import BuildProfile from 'BuildProfile';
+
+let context = getContext(this) as common.UIAbilityContext;
+interface CodePushConfig{
+  Staging:String;
+  Production:String;
+  ServerUrl:String;
+  PublicKey:String;
+}
 
 @Builder
-export function buildCustomRNComponent(ctx: ComponentBuilderContext) {}
+export function buildCustomRNComponent(ctx: ComponentBuilderContext) {
+  Stack() {
+    componentBuilder(ctx)
+  }
+}
 
 const wrappedCustomRNComponentBuilder = wrapBuilder(buildCustomRNComponent)
 
@@ -23,13 +38,25 @@ struct Index {
   @StorageLink('RNOHCoreContext') private rnohCoreContext: RNOHCoreContext | undefined = undefined
   @State shouldShow: boolean = false
   private logger?: RNOHLogger
+  private bundlePath:string = 'bundle.harmony.js'
 
   aboutToAppear() {
     this.logger = this.rnohCoreContext!.logger.clone("Index")
     const stopTracing = this.logger.clone("aboutToAppear").startTracing();
 
+    this.setCodeConfig()
     this.shouldShow = true
     stopTracing();
+  }
+
+  setCodeConfig(){
+      const CodePushConfig: CodePushConfig = {
+        Staging:BuildProfile.Staging,
+        Production:BuildProfile.Production,
+        ServerUrl:BuildProfile.ServerUrl,
+        PublicKey:BuildProfile.PublicKey
+      }
+      AppStorage.SetOrCreate('CodePushConfig',CodePushConfig)
   }
 
   onBackPress(): boolean | undefined {
@@ -52,7 +79,17 @@ struct Index {
             enableNDKTextMeasuring: true, // 该项必须为true，用于开启NDK文本测算
             enableBackgroundExecutor: false,
             enableCAPIArchitecture: true, // 该项必须为true，用于开启CAPI
-            arkTsComponentNames: []
+            arkTsComponentNames: [
+              "RNSScreen",
+              "RNSFullWindowOverlay",
+              "RNSModalScreen",
+              "RNSScreenContainer",
+              "RNSScreenNavigationContainer",
+              "RNSScreenStack",
+              "RNSScreenStackHeaderSubview",
+              "RNSSearchBar",
+              "RNSScreenStackHeaderConfig",
+            ]
           },
           initialProps: { "foo": "bar" } as Record<string, string>,
           appKey: "GatherApp",
@@ -66,6 +103,7 @@ struct Index {
               // NOTE: to load the bundle from file, place it in
               // `/data/app/el2/100/base/com.rnoh.tester/files/bundle.harmony.js`
               // on your device. The path mismatch is due to app sandboxing on OpenHarmony
+              new FileJSBundleProvider(context.filesDir + '/Bundles/' + this.bundlePath),
               new FileJSBundleProvider('/data/storage/el2/base/files/bundle.harmony.js'),
               new ResourceJSBundleProvider(this.rnohCoreContext.uiAbilityContext.resourceManager, 'hermes_bundle.hbc'),
               new ResourceJSBundleProvider(this.rnohCoreContext.uiAbilityContext.resourceManager, 'bundle.harmony.js')

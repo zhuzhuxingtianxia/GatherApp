@@ -3,7 +3,14 @@ cmake_minimum_required(VERSION 3.4.1)
 set(CMAKE_SKIP_BUILD_RPATH TRUE)
 set(OH_MODULE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../oh_modules")
 set(OH_MODULES "${CMAKE_CURRENT_SOURCE_DIR}/../../../oh_modules")
+set(OH_MODULES_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../../../oh_modules")
 set(RNOH_APP_DIR "${CMAKE_CURRENT_SOURCE_DIR}")
+
+message(STATUS "========================================")
+message(STATUS "变量值为: ${OH_MODULES_DIR}")
+message(STATUS "========================================")
+
+include("${CMAKE_CURRENT_SOURCE_DIR}/autolinking.cmake")
 
 
 set(RNOH_CPP_DIR "${OH_MODULE_DIR}/@rnoh/react-native-openharmony/src/main/cpp")
@@ -13,7 +20,7 @@ set(CMAKE_CXX_FLAGS "-fstack-protector-strong -Wl,-z,relro,-z,now,-z,noexecstack
 add_compile_definitions(WITH_HITRACE_SYSTRACE)
 set(WITH_HITRACE_SYSTRACE 1) # for other CMakeLists.txt files to use
 
-add_subdirectory("${OH_MODULES}/@react-native-ohos/react-native-safe-area-context/src/main/cpp" ./safe-area)
+add_subdirectory("${OH_MODULE_DIR}/@react-native-ohos/react-native-screens/src/main/cpp" ./rnoh_screens)
 
 add_subdirectory("${RNOH_CPP_DIR}" ./rn)
 
@@ -23,8 +30,8 @@ add_library(rnoh_app SHARED
     "${RNOH_CPP_DIR}/RNOHAppNapiBridge.cpp"
 )
 
-
+autolink_libraries(rnoh_app)
 target_link_libraries(rnoh_app PUBLIC rnoh)
+target_link_libraries(rnoh_app PUBLIC rnoh_screens)
 
-target_link_libraries(rnoh_app PUBLIC rnoh_safe_area)
 

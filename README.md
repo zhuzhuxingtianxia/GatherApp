@@ -20,7 +20,6 @@ pnpm run ios
 // harmony - 打bundle包
 pnpm run harmony
 
-
 ```
 ## 运行pods时，Specs无法下载
 切换下载源，在podfile顶部添加如下：
@@ -35,6 +34,8 @@ source 'https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git'
 
 ```
 pnpm install @react-native-oh/react-native-harmony@0.86.1 @react-native-oh/react-native-harmony-cli@0.86.1
+pnpm add @react-native-ohos/react-native-code-push@9.1.0
+pnpm add @react-native-ohos/react-native-safe-area-context@5.6.5
 ```
 查看对等依赖的ReactNative版本
 ```

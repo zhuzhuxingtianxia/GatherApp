@@ -1281,7 +1281,7 @@ var __BUNDLE_START_TIME__=globalThis.nativePerformanceNow?nativePerformanceNow()
 __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, _dependencyMap) {
   var _interopRequireDefault = _$$_REQUIRE(_dependencyMap[0], "@babel/runtime/helpers/interopRequireDefault");
   var _reactNative = _$$_REQUIRE(_dependencyMap[1], "react-native");
-  var _App = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[2], "./App"));
+  var _App = _interopRequireDefault(_$$_REQUIRE(_dependencyMap[2], "./src/app/App"));
   /**
    * @format
    */
@@ -92882,7 +92882,7 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
   exports.default = void 0;
   var _reactNative = _$$_REQUIRE(_dependencyMap[0], "react-native");
   var _jsxRuntime = _$$_REQUIRE(_dependencyMap[1], "react/jsx-runtime");
-  var _jsxFileName = "/Users/hil/Desktop/MyGit/GatherApp/App.tsx";
+  var _jsxFileName = "/Users/hil/Desktop/MyGit/GatherApp/src/app/App.tsx";
   /**
    * Sample React Native App
    * https://github.com/facebook/react-native
@@ -92892,29 +92892,27 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
   // import {
   //   SafeAreaProvider,
   //   useSafeAreaInsets,
-  // } from 'react-native-safe-area-context';
+  //   initialWindowMetrics,
+  // } from "react-native-safe-area-context";
   function App() {
     var isDarkMode = (0, _reactNative.useColorScheme)() === 'dark';
-    return /*#__PURE__*/(0, _jsxRuntime.jsxs)(_reactNative.View, {
-      style: styles.container,
-      children: [/*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.StatusBar, {
-        barStyle: isDarkMode ? 'light-content' : 'dark-content'
-      }), /*#__PURE__*/(0, _jsxRuntime.jsx)(AppContent, {})]
-    });
-  }
-  function AppContent() {
-    // const safeAreaInsets = useSafeAreaInsets();
-
-    return /*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.View, {
-      style: styles.container,
-      children: /*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.Text, {
-        style: {
-          fontSize: 18,
-          fontWeight: 600
-        },
-        children: "Hello World"
+    var PlatformName = "harmony";
+    return (
+      /*#__PURE__*/
+      // <SafeAreaProvider initialMetrics={initialWindowMetrics}>
+      //   <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+      (0, _jsxRuntime.jsx)(_reactNative.View, {
+        style: styles.container,
+        children: /*#__PURE__*/(0, _jsxRuntime.jsx)(_reactNative.Text, {
+          style: {
+            fontSize: 18,
+            fontWeight: 600
+          },
+          children: `Hello World ${PlatformName}`
+        })
       })
-    });
+      // </SafeAreaProvider>
+    );
   }
   var styles = _reactNative.StyleSheet.create({
     container: {
@@ -92924,7 +92922,7 @@ __d(function (global, _$$_REQUIRE, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, e
     }
   });
   var _default = exports.default = App;
-},640,[2,91],"App.tsx");
+},640,[2,91],"src/app/App.tsx");
 __d(function(global, require, _importDefaultUnused, _importAllUnused, module, exports, _dependencyMapUnused) {
   module.exports = {
   "name": "GatherApp",

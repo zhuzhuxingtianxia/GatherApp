@@ -6,6 +6,14 @@
       "arguments": "",
       "cppFlags": ""
     },
+    "arkOptions": {
+      "buildProfileFields": {
+        "Staging": "测试环境Key",
+        "Production": "生产环境Key",
+        "ServerUrl": '服务端地址',
+        "PublicKey": "PublicKey"
+      },
+    },
     "resOptions": {
       "copyCodeResource": {
         "enable": false
