@@ -58,6 +58,9 @@ yarn install @react-navigation/native
 ```
 
 ## 鸿蒙端问题 - 坑很多
+
+[三方库对照表](https://gitcode.com/CPF-RN/usage-docs)
+
 ### react-native-code-push
 @react-native-ohos/react-native-code-push 只能与微软的react-native-code-push兼容使用。其他fork的库无法兼容
 暂不知道底层实现原理。修改@react-native-ohos/react-native-code-push/package.json文件下的harmony.alias与其他库名一致也无效。
