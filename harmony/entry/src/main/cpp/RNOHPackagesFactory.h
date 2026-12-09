@@ -6,11 +6,17 @@
 #pragma once
 #include "RNOH/Package.h"
 #include "CodePushPackage.h"
+#include "RnohReactNativeHarmonyGestureHandlerPackage.h"
+#include "ReanimatedPackage.h"
 #include "SafeAreaViewPackage.h"
+#include "ReanimatedWorkletPackage.h"
 
 std::vector<rnoh::Package::Shared> createRNOHPackages(const rnoh::Package::Context &ctx) {
   return {
     std::make_shared<rnoh::CodePushPackage>(ctx),
+    std::make_shared<rnoh::RnohReactNativeHarmonyGestureHandlerPackage>(ctx),
+    std::make_shared<rnoh::ReanimatedPackage>(ctx),
     std::make_shared<rnoh::SafeAreaViewPackage>(ctx),
+    std::make_shared<rnoh::ReanimatedWorkletPackage>(ctx),
   };
 }

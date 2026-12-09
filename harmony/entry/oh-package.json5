@@ -8,6 +8,7 @@
   "dependencies": {
     "@rnoh/react-native-openharmony": "0.86.1",
     "@react-native-ohos/react-native-screens": "file:../../node_modules/@react-native-ohos/react-native-screens/harmony/screens.har",
+    "@react-native-ohos/react-native-gesture-handler": "file:../../node_modules/@react-native-ohos/react-native-gesture-handler/harmony/gesture_handler.har"
   },
   "devDependencies": {},
   "dynamicDependencies": {}

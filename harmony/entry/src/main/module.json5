@@ -11,8 +11,25 @@
       },
       {
         "name": "ohos.permission.ACCELEROMETER",
-        "reason": "$string:permission_desc"
-      }
+        "reason": "$string:accele_reason_desc",
+        "usedScene": {
+          "abilities": [
+            "EntryAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.GYROSCOPE",
+        "reason": "$string:gyr_reason",
+        "usedScene": {
+          "abilities": [
+            "EntryAbility"
+          ],
+          "when":"inuse"
+        }
+      },
+
     ],
     "deviceTypes": [
       "phone"

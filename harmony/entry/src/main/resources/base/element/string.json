@@ -17,8 +17,12 @@
       "value": "APP需要联网"
     },
     {
-      "name": "permission_desc",
+      "name": "accele_reason_desc",
       "value": "摇一摇权限"
+    },
+    {
+      "name": "gyr_reason",
+      "value": "使用陀螺仪传感器"
     }
   ]
 }

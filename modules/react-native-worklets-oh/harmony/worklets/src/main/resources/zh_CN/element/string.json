@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "模块描述"
+    },
+    {
+      "name": "ReanimatedWorkletsAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "ReanimatedWorkletsAbility_label",
+      "value": "label"
+    }
+  ]
+}

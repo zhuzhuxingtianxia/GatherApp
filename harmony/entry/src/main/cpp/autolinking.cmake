@@ -5,11 +5,17 @@ cmake_minimum_required(VERSION 3.5)
 # @actor RNOH_APP
 function(autolink_libraries target)
     add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-code-push/src/main/cpp" ./rnoh_code_push)
+    add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-gesture-handler/src/main/cpp" ./rnoh_gesture_handler)
+    add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-reanimated/src/main/cpp" ./rnoh_reanimated)
     add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-safe-area-context/src/main/cpp" ./rnoh_safe_area)
+    add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-worklets/src/main/cpp" ./rnoh_worklets)
 
     set(AUTOLINKED_LIBRARIES
         rnoh_code_push
+        rnoh_gesture_handler
+        rnoh_reanimated
         rnoh_safe_area
+        rnoh_worklets
     )
 
     foreach(lib ${AUTOLINKED_LIBRARIES})

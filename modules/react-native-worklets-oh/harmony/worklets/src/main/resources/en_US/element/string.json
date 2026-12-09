@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "ReanimatedWorkletsAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "ReanimatedWorkletsAbility_label",
+      "value": "label"
+    }
+  ]
+}

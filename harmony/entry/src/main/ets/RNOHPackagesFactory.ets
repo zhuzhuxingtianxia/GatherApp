@@ -4,11 +4,17 @@
  */
 import type { RNPackageContext, RNOHPackage } from '@rnoh/react-native-openharmony';
 import CodePushPackage from '@react-native-ohos/react-native-code-push';
+import RnohReactNativeHarmonyGestureHandlerPackage from '@react-native-ohos/react-native-gesture-handler';
+import ReanimatedPackage from '@react-native-ohos/react-native-reanimated';
 import SafeAreaViewPackage from '@react-native-ohos/react-native-safe-area-context';
+import ReanimatedWorkletPackage from '@react-native-ohos/react-native-worklets';
 
 export function createRNOHPackages(ctx: RNPackageContext): RNOHPackage[] {
   return [
     new CodePushPackage(ctx),
+    new RnohReactNativeHarmonyGestureHandlerPackage(ctx),
+    new ReanimatedPackage(ctx),
     new SafeAreaViewPackage(ctx),
+    new ReanimatedWorkletPackage(ctx),
   ];
 }
