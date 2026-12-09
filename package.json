@@ -21,6 +21,7 @@
     "@react-native-ohos/react-native-reanimated": "4.1.0-beta.1",
     "@react-native-ohos/react-native-safe-area-context": "5.6.5",
     "@react-native-ohos/react-native-screens": "^4.9.0",
+    "@react-native-ohos/react-native-webview": "13.16.4",
     "@react-native-ohos/react-native-worklets": "file:./modules/react-native-worklets-oh",
     "@react-navigation/bottom-tabs": "^7.22.0",
     "@react-navigation/native": "^7.5.2",
@@ -34,6 +35,7 @@
     "react-native-reanimated": "4.5.3",
     "react-native-safe-area-context": "^5.5.2",
     "react-native-screens": "^4.30.1",
+    "react-native-webview": "13.16.1",
     "react-native-worklets": "0.11.4",
     "react-redux": "^9.3.1",
     "redux-persist": "^6.0.0"

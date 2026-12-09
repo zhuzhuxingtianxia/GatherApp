@@ -8,6 +8,7 @@ function(autolink_libraries target)
     add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-gesture-handler/src/main/cpp" ./rnoh_gesture_handler)
     add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-reanimated/src/main/cpp" ./rnoh_reanimated)
     add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-safe-area-context/src/main/cpp" ./rnoh_safe_area)
+    add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-webview/src/main/cpp" ./rnoh_webview)
     add_subdirectory("${OH_MODULES_DIR}/@react-native-ohos/react-native-worklets/src/main/cpp" ./rnoh_worklets)
 
     set(AUTOLINKED_LIBRARIES
@@ -15,6 +16,7 @@ function(autolink_libraries target)
         rnoh_gesture_handler
         rnoh_reanimated
         rnoh_safe_area
+        rnoh_webview
         rnoh_worklets
     )
 

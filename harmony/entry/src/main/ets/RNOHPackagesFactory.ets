@@ -7,6 +7,7 @@ import CodePushPackage from '@react-native-ohos/react-native-code-push';
 import RnohReactNativeHarmonyGestureHandlerPackage from '@react-native-ohos/react-native-gesture-handler';
 import ReanimatedPackage from '@react-native-ohos/react-native-reanimated';
 import SafeAreaViewPackage from '@react-native-ohos/react-native-safe-area-context';
+import WebViewPackage from '@react-native-ohos/react-native-webview';
 import ReanimatedWorkletPackage from '@react-native-ohos/react-native-worklets';
 
 export function createRNOHPackages(ctx: RNPackageContext): RNOHPackage[] {
@@ -15,6 +16,7 @@ export function createRNOHPackages(ctx: RNPackageContext): RNOHPackage[] {
     new RnohReactNativeHarmonyGestureHandlerPackage(ctx),
     new ReanimatedPackage(ctx),
     new SafeAreaViewPackage(ctx),
+    new WebViewPackage(ctx),
     new ReanimatedWorkletPackage(ctx),
   ];
 }

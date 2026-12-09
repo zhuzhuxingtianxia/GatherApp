@@ -2664,6 +2664,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@react-native-ohos/react-native-webview@npm:13.16.4":
+  version: 13.16.4
+  resolution: "@react-native-ohos/react-native-webview@npm:13.16.4"
+  dependencies:
+    escape-string-regexp: ^4.0.0
+    invariant: 2.2.4
+    react-native-webview: 13.16.0
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 29103c813cf9ac910eaecb209e8e8f61f43b68455f7d8755d4e4e54beb7b308175ee5a2658462dfa762154a5727d95c55769214ac29bfe20dc3383c7e6079ca5
+  languageName: node
+  linkType: hard
+
 "@react-native-ohos/react-native-worklets@file:./modules/react-native-worklets-oh::locator=GatherApp%40workspace%3A.":
   version: 1.2.0-beta.1
   resolution: "@react-native-ohos/react-native-worklets@file:./modules/react-native-worklets-oh#./modules/react-native-worklets-oh::hash=4da174&locator=GatherApp%40workspace%3A."
@@ -3247,15 +3261,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/mkdirp@npm:^0.5.2":
-  version: 0.5.2
-  resolution: "@types/mkdirp@npm:0.5.2"
-  dependencies:
-    "@types/node": "*"
-  checksum: 21e6681ee18cee6314dbe0f57ada48981912b76de8266f438ba2573770d60aaa8dd376baad3f20e2346696a7cca84b0aadd1737222341553a0091831a46e6ad1
-  languageName: node
-  linkType: hard
-
 "@types/node@npm:*":
   version: 26.6.11
   resolution: "@types/node@npm:26.6.11"
@@ -3499,6 +3504,7 @@ __metadata:
     "@react-native-ohos/react-native-reanimated": 4.1.0-beta.1
     "@react-native-ohos/react-native-safe-area-context": 5.6.5
     "@react-native-ohos/react-native-screens": ^4.9.0
+    "@react-native-ohos/react-native-webview": 13.16.4
     "@react-native-ohos/react-native-worklets": "file:./modules/react-native-worklets-oh"
     "@react-native/babel-preset": 0.86.3
     "@react-native/eslint-config": 0.86.3
@@ -3516,7 +3522,6 @@ __metadata:
     axios: ^1.22.0
     babel-plugin-module-resolver: ^5.0.3
     eslint: ^8.19.0
-    hilog: ^1.0.7
     jest: ^29.6.3
     prettier: 2.8.8
     react: 19.2.3
@@ -3525,6 +3530,7 @@ __metadata:
     react-native-reanimated: 4.5.3
     react-native-safe-area-context: ^5.5.2
     react-native-screens: ^4.30.1
+    react-native-webview: 13.16.1
     react-native-worklets: 0.11.4
     react-redux: ^9.3.1
     react-test-renderer: 19.2.3
@@ -3656,7 +3662,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ansi-styles@npm:^3.2.0, ansi-styles@npm:^3.2.1":
+"ansi-styles@npm:^3.2.0":
   version: 3.2.1
   resolution: "ansi-styles@npm:3.2.1"
   dependencies:
@@ -4401,17 +4407,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chalk@npm:^2.4.2":
-  version: 2.4.2
-  resolution: "chalk@npm:2.4.2"
-  dependencies:
-    ansi-styles: ^3.2.1
-    escape-string-regexp: ^1.0.5
-    supports-color: ^5.3.0
-  checksum: ec3661d38fe77f681200f878edbd9448821924e0f93a9cefc0e26a33b145f1027a2084bf19967160d11e1f03bfe4eaffcabf5493b89098b2782c3fe0b03d80c2
-  languageName: node
-  linkType: hard
-
 "chalk@npm:^4, chalk@npm:^4.0.0, chalk@npm:^4.1.0, chalk@npm:^4.1.1, chalk@npm:^4.1.2":
   version: 4.1.2
   resolution: "chalk@npm:4.1.2"
@@ -4488,15 +4483,6 @@ __metadata:
   version: 3.9.0
   resolution: "ci-info@npm:3.9.0"
   checksum: 6b19dc9b2966d1f8c2041a838217299718f15d6c4b63ae36e4674edd2bee48f780e94761286a56aa59eb305a85fbea4ddffb7630ec063e7ec7e7e5ad42549a87
-  languageName: node
-  linkType: hard
-
-"cify@npm:2.1.1":
-  version: 2.1.1
-  resolution: "cify@npm:2.1.1"
-  dependencies:
-    ntils: ^2.0.3
-  checksum: 5b28d4eac18a861bbcfca56f21deba7dbb45a93a12ee0e0fa6e4763e3ece4fb1fadd42ad43f0d744104986c9f0a27eb0d108c4b43dc8f580adb66ecb0820e7eb
   languageName: node
   linkType: hard
 
@@ -6425,13 +6411,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"has-flag@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "has-flag@npm:3.0.0"
-  checksum: 4a15638b454bf086c8148979aae044dd6e39d63904cd452d970374fa6a87623423da485dfb814e7be882e05c096a7ccf1ebd48e7e7501d0208d8384ff4dea73b
-  languageName: node
-  linkType: hard
-
 "has-flag@npm:^4.0.0":
   version: 4.0.0
   resolution: "has-flag@npm:4.0.0"
@@ -6573,20 +6552,6 @@ __metadata:
   dependencies:
     hermes-estree: 0.25.1
   checksum: 4edcfaa3030931343b540182b83c432aba4cdcb1925952521ab4cfb7ab90c2c1543dfcb042ccd51d5e81e4bfe2809420e85902c2ff95ef7c6c64644ce17138ea
-  languageName: node
-  linkType: hard
-
-"hilog@npm:^1.0.7":
-  version: 1.0.7
-  resolution: "hilog@npm:1.0.7"
-  dependencies:
-    "@types/mkdirp": ^0.5.2
-    chalk: ^2.4.2
-    mkdirp: ^0.5.1
-    ntils: ^4.0.8
-    oneport: ^1.0.2
-    split: ^1.0.1
-  checksum: f817f70ba48dc03e6893ea276f2f0a33be75256630c33960eb9426dd83e2a1fd516bfc4eb1e2be52f4448c86646bdf3b29ea1d9bf72056ec01346c9558e6c8dc
   languageName: node
   linkType: hard
 
@@ -6809,7 +6774,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"invariant@npm:^2.2.4":
+"invariant@npm:2.2.4, invariant@npm:^2.2.4":
   version: 2.2.4
   resolution: "invariant@npm:2.2.4"
   dependencies:
@@ -8618,13 +8583,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimist@npm:^1.2.6":
-  version: 1.2.8
-  resolution: "minimist@npm:1.2.8"
-  checksum: 75a6d645fb122dad29c06a7597bddea977258957ed88d7a6df59b5cd3fe4a527e253e9bbf2e783e4b73657f9098b96a5fe96ab8a113655d4109108577ecf85b0
-  languageName: node
-  linkType: hard
-
 "minipass@npm:^3.0.0":
   version: 3.3.6
   resolution: "minipass@npm:3.3.6"
@@ -8681,17 +8639,6 @@ __metadata:
     for-in: ^1.0.2
     is-extendable: ^1.0.1
   checksum: 820d5a51fcb7479f2926b97f2c3bb223546bc915e6b3a3eb5d906dda871bba569863595424a76682f2b15718252954644f3891437cb7e3f220949bed54b1750d
-  languageName: node
-  linkType: hard
-
-"mkdirp@npm:^0.5.1":
-  version: 0.5.6
-  resolution: "mkdirp@npm:0.5.6"
-  dependencies:
-    minimist: ^1.2.6
-  bin:
-    mkdirp: bin/cmd.js
-  checksum: 0c91b721bb12c3f9af4b77ebf73604baf350e64d80df91754dc509491ae93bf238581e59c7188360cec7cb62fc4100959245a42cfe01834efedc5e9d068376c2
   languageName: node
   linkType: hard
 
@@ -8916,27 +8863,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ntils@npm:2.0.3":
-  version: 2.0.3
-  resolution: "ntils@npm:2.0.3"
-  checksum: 521ff58c28a87b45d0f0f884228c4b96d08834b1c348a9a5042462153fa5a158eae2c01f0b80e971fa2ae97316c943bfa76f6ec4087daa5bfabdf0bede281316
-  languageName: node
-  linkType: hard
-
-"ntils@npm:^2.0.3":
-  version: 2.1.2
-  resolution: "ntils@npm:2.1.2"
-  checksum: 7fe9f34f379632e2220381d8cdd1d77469fd6d6921a4f588e62ed7a693cbd451d3b50c44b2fe76faaad38ce5d715c989405e9f42aa309cca9f2b4e746d3fe338
-  languageName: node
-  linkType: hard
-
-"ntils@npm:^4.0.8":
-  version: 4.2.0
-  resolution: "ntils@npm:4.2.0"
-  checksum: 172fe96ecdda4919672312f02b52585a8b65bcf00be2eda85b5d7a0660684eaf4a0a5ea8688d50c237bc550a8b97dc0c8dfcec23d26976a62d6357f8dc76bc1b
-  languageName: node
-  linkType: hard
-
 "nullthrows@npm:^1.1.1":
   version: 1.1.1
   resolution: "nullthrows@npm:1.1.1"
@@ -9084,16 +9010,6 @@ __metadata:
   dependencies:
     wrappy: 1
   checksum: cd0a88501333edd640d95f0d2700fbde6bff20b3d4d9bdc521bdd31af0656b5706570d6c6afe532045a20bb8dc0849f8332d6f2a416e0ba6d3d3b98806c7db68
-  languageName: node
-  linkType: hard
-
-"oneport@npm:^1.0.2":
-  version: 1.0.3
-  resolution: "oneport@npm:1.0.3"
-  dependencies:
-    cify: 2.1.1
-    ntils: 2.0.3
-  checksum: ae9401dc52fc73538be84e59a90990a7da67c4cd6e7d32425f104122f5dd6456acae31abc5e2bb5e0655994667dadc66298d636f963a9e0c81f3aeb4593c55db
   languageName: node
   linkType: hard
 
@@ -9683,6 +9599,32 @@ __metadata:
     react: "*"
     react-native: "*"
   checksum: 33ec3bc5e686c6b6df36fa9b3e2496c732c2619c4f6ca5253cc99ad797f2f066d9cc982f657b12008b96e9220c49942a3d80509c6b01645809a63dda8e1f6c2b
+  languageName: node
+  linkType: hard
+
+"react-native-webview@npm:13.16.0":
+  version: 13.16.0
+  resolution: "react-native-webview@npm:13.16.0"
+  dependencies:
+    escape-string-regexp: ^4.0.0
+    invariant: 2.2.4
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: a6fefc1bc977c1d121057c91696edb08ca170421a6d6ad5a9bcda279a20eca84aaaf553eca3a8e51b621e22fd473afa8bc994888807fb7db154eb9d7acb87928
+  languageName: node
+  linkType: hard
+
+"react-native-webview@npm:13.16.1":
+  version: 13.16.1
+  resolution: "react-native-webview@npm:13.16.1"
+  dependencies:
+    escape-string-regexp: ^4.0.0
+    invariant: 2.2.4
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: c202500df090114877d7a92549dbac1c36bdcc2010d50ddffb57aedcec81870d9695f1e4e3ef852cbe02a8ef952ef8626b120b774813c396a32b4fdc5838a4a5
   languageName: node
   linkType: hard
 
@@ -10680,15 +10622,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"split@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "split@npm:1.0.1"
-  dependencies:
-    through: 2
-  checksum: 12f4554a5792c7e98bb3e22b53c63bfa5ef89aa704353e1db608a55b51f5b12afaad6e4a8ecf7843c15f273f43cdadd67b3705cc43d48a75c2cf4641d51f7e7a
-  languageName: node
-  linkType: hard
-
 "sprintf-js@npm:~1.0.2":
   version: 1.0.3
   resolution: "sprintf-js@npm:1.0.3"
@@ -10985,15 +10918,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"supports-color@npm:^5.3.0":
-  version: 5.5.0
-  resolution: "supports-color@npm:5.5.0"
-  dependencies:
-    has-flag: ^3.0.0
-  checksum: 95f6f4ba5afdf92f495b5a912d4abee8dcba766ae719b975c56c084f5004845f6f5a5f7769f52d53f40e21952a6d87411bafe34af4a01e65f9926002e38e1dac
-  languageName: node
-  linkType: hard
-
 "supports-color@npm:^7.1.0":
   version: 7.2.0
   resolution: "supports-color@npm:7.2.0"
@@ -11103,7 +11027,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"through@npm:2, through@npm:^2.3.6":
+"through@npm:^2.3.6":
   version: 2.3.8
   resolution: "through@npm:2.3.8"
   checksum: a38c3e059853c494af95d50c072b83f8b676a9ba2818dcc5b108ef252230735c54e0185437618596c790bbba8fcdaef5b290405981ffa09dce67b1f1bf190cbd

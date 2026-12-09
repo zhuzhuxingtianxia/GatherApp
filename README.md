@@ -57,7 +57,7 @@ yarn install @react-navigation/native
 
 ```
 
-## 问题
+## 鸿蒙端问题 - 坑很多
 ### react-native-code-push
 @react-native-ohos/react-native-code-push 只能与微软的react-native-code-push兼容使用。其他fork的库无法兼容
 暂不知道底层实现原理。修改@react-native-ohos/react-native-code-push/package.json文件下的harmony.alias与其他库名一致也无效。
@@ -66,6 +66,7 @@ yarn install @react-navigation/native
 需2.31.0及以上版本。否则需改继承关系RNPackage -> RNOHPackage。
 对等依赖`react-native-gesture-handler@2.33.1`
 
+### @react-native-ohos/react-native-reanimated
 "@react-native-ohos/react-native-reanimated": "4.1.0-beta.1",
 "@react-native-ohos/react-native-worklets": "1.2.0"
 
@@ -78,3 +79,21 @@ npx tsc
 与
 @react-native-ohos/react-native-worklets/harmony/worklets/src/main/cpp/Common/cpp/worklets/Compat/StableApi.h
 变量版本需保持一致
+
+### @react-native-ohos/react-native-webview
+如果界面渲染显示：`React Native WebView does not support this platform.`
+则需修改`node_modules/@react-native-ohos/react-native-webview/src/WebView.tsx`:
+```
+import {WebView} from 'react-native-webview';
+
+export { WebView };
+export default WebView;
+```
+改为：
+```
+import WebView from './WebView.harmony';
+
+export { WebView };
+export default WebView;
+```
+
