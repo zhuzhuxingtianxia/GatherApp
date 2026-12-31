@@ -57,6 +57,9 @@ yarn install @react-navigation/native
 
 ```
 
+## RN如何与鸿蒙端交互
+
+
 ## 鸿蒙端问题 - 坑很多
 
 [三方库对照表](https://gitcode.com/CPF-RN/usage-docs)
